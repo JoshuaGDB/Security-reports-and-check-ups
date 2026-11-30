@@ -14,6 +14,7 @@ Security check-ups and penetration test reports for [OWASP Juice Shop](https://g
 | IDOR on Basket Endpoint | Basket data of another user returned via `/rest/basket/{id}` | A01:2021 Broken Access Control | Postman | [Juice Shop - IDOR Report.xlsx](Juice%20Shop%20-%20IDOR%20Report.xlsx) |
 | SQL Injection in Login | Authentication bypass as administrator via the login form | A03:2021 Injection | Browser, Postman | [Juice Shop - SQL Injection Report.xlsx](Juice%20Shop%20-%20SQL%20Injection%20Report.xlsx) |
 | XSS with Nuclei (CVE check) | Reflected XSS in the `q` parameter, missing security headers, technology disclosure | A03:2021 Injection, A05:2021 Security Misconfiguration | Nuclei, Katana | [Juice Shop - XSS with Nuclei CVE Check Report.xlsx](Juice%20Shop%20-%20XSS%20with%20Nuclei%20CVE%20Check%20Report.xlsx) |
+| Business Logic (cart quantity) | Negative basket quantity reduces the order total | A04:2021 Insecure Design | OWASP ZAP | [Juice Shop - Business Logic Report.xlsx](Juice%20Shop%20-%20Business%20Logic%20Report.xlsx) |
 
 ## Structure
 
