@@ -13,6 +13,7 @@ Security check-ups and penetration test reports for [OWASP Juice Shop](https://g
 | Stack Trace, Access Control and XSS | Excessive stack trace, access control on admin and user endpoints, DOM XSS in search | A03, A01, A05 | Browser, Postman | [Juice Shop - XSS and SQL Security Report.xlsx](Juice%20Shop%20-%20XSS%20and%20SQL%20Security%20Report.xlsx) |
 | IDOR on Basket Endpoint | Basket data of another user returned via `/rest/basket/{id}` | A01:2021 Broken Access Control | Postman | [Juice Shop - IDOR Report.xlsx](Juice%20Shop%20-%20IDOR%20Report.xlsx) |
 | SQL Injection in Login | Authentication bypass as administrator via the login form | A03:2021 Injection | Browser, Postman | [Juice Shop - SQL Injection Report.xlsx](Juice%20Shop%20-%20SQL%20Injection%20Report.xlsx) |
+| XSS with Nuclei (CVE check) | Reflected XSS in the `q` parameter, missing security headers, technology disclosure | A03:2021 Injection, A05:2021 Security Misconfiguration | Nuclei, Katana | [Juice Shop - XSS with Nuclei CVE Check Report.xlsx](Juice%20Shop%20-%20XSS%20with%20Nuclei%20CVE%20Check%20Report.xlsx) |
 
 ## Structure
 
