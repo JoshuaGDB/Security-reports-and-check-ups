@@ -1,5 +1,10 @@
-# Security-reports-and-check-ups
-# Juice Shop Dependency Audit - dependency check-up alongside with packaged version as a part of OWASP Juice Shop challenge
-# Race Condition Coupon OWASP Juice Shop - race condition check-up via OWASP ZAP as a part of OWASP Juice Shop challenge
-# Race Condition _ Broken Anti-Automation - Penetration Test Report - race condition check-up via Burp Suite as a part of OWASP Juice Shop challenge
-# Report on CWE-89_CWE-754 - SQL injection Vulnerability Report as a part of OWASP Juice Shop 
+# Security Reports and Check-ups
+
+A personal repository of security check-ups and reports performed on [OWASP Juice Shop](https://github.com/juice-shop/juice-shop) as part of its challenges.
+
+## Reports
+
+- **Juice Shop Dependency Audit** - dependency check-up alongside the packaged version, as part of the OWASP Juice Shop challenge.
+- **Race Condition Coupon** - race condition check-up via OWASP ZAP, as part of the OWASP Juice Shop challenge.
+- **Race Condition – Broken Anti-Automation** - penetration test report on race condition via Burp Suite, as part of the OWASP Juice Shop challenge.
+- **Report on CWE-89 / CWE-754** - SQL injection vulnerability report, as part of the OWASP Juice Shop challenge.
