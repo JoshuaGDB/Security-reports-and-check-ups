@@ -6,13 +6,13 @@ Security check-ups and penetration test reports for [OWASP Juice Shop](https://g
 
 | Report | Area | OWASP Top 10 (2021) | Tool | File |
 |--------|------|---------------------|------|------|
-| Dependency Audit | Vulnerable packages (`jsonwebtoken`, `express-jwt`) and fixed versions | A06:2021 Vulnerable and Outdated Components | Dependency check | [Juice Shop Dependency Audit.xlsx](<Juice%20Shop%20Dependency%20Audit.xlsx>) |
-| Race Condition: Coupon | Business logic bypass in coupon redemption | A04:2021 Insecure Design | OWASP ZAP | [Race Condition Coupon OWASP Juice Shop.xlsx](<Race%20Condition%20Coupon%20OWASP%20Juice%20Shop.xlsx>) |
-| Race Condition: Broken Anti-Automation | Race condition in the feedback submission endpoint | A04:2021 Insecure Design | Burp Suite | [Race Condition Broken Anti-Automation - Penetration Test Report.xlsx](<Race%20Condition%20Broken%20Anti-Automation%20-%20Penetration%20Test%20Report.xlsx>) |
-| SQL Injection (CWE-89 / CWE-754) | SQL injection and column enumeration | A03:2021 Injection | Manual testing | [Report on CWE-89_CWE-754.xlsx](Report%20on%20CWE-89_CWE-754.xlsx) |
-| Stack Trace, Access Control and XSS | Excessive stack trace, access control on admin and user endpoints, DOM XSS in search | A03, A01, A05 | Browser, Postman | [Juice Shop Security Report on XSS and SQL.xlsx](<Juice%20Shop%20Security%20Report%20on%20XSS%20and%20SQL.xlsx>) |
-| IDOR on Basket Endpoint | Basket data of another user returned via `/rest/basket/{id}` | A01:2021 Broken Access Control | Postman | [Juice_Shop_IDOR_Report.xlsx](Juice_Shop_IDOR_Report.xlsx) |
-| SQL Injection in Login | Authentication bypass as administrator via the login form | A03:2021 Injection | Browser, Postman | [Juice_Shop_SQL_Injection_Report.xlsx](Juice_Shop_SQL_Injection_Report.xlsx) |
+| Dependency Audit | Vulnerable packages (`jsonwebtoken`, `express-jwt`) and fixed versions | A06:2021 Vulnerable and Outdated Components | Dependency check | [Juice Shop - Dependency Audit Report.xlsx](Juice%20Shop%20-%20Dependency%20Audit%20Report.xlsx) |
+| Race Condition: Coupon | Business logic bypass in coupon redemption | A04:2021 Insecure Design | OWASP ZAP | [Juice Shop - Race Condition Coupon Report.xlsx](Juice%20Shop%20-%20Race%20Condition%20Coupon%20Report.xlsx) |
+| Race Condition: Broken Anti-Automation | Race condition in the feedback submission endpoint | A04:2021 Insecure Design | Burp Suite | [Juice Shop - Race Condition Broken Anti-Automation Report.xlsx](Juice%20Shop%20-%20Race%20Condition%20Broken%20Anti-Automation%20Report.xlsx) |
+| SQL Injection (CWE-89 / CWE-754) | SQL injection and column enumeration | A03:2021 Injection | Manual testing | [Juice Shop - SQL Injection CWE-89 and CWE-754 Report.xlsx](Juice%20Shop%20-%20SQL%20Injection%20CWE-89%20and%20CWE-754%20Report.xlsx) |
+| Stack Trace, Access Control and XSS | Excessive stack trace, access control on admin and user endpoints, DOM XSS in search | A03, A01, A05 | Browser, Postman | [Juice Shop - XSS and SQL Security Report.xlsx](Juice%20Shop%20-%20XSS%20and%20SQL%20Security%20Report.xlsx) |
+| IDOR on Basket Endpoint | Basket data of another user returned via `/rest/basket/{id}` | A01:2021 Broken Access Control | Postman | [Juice Shop - IDOR Report.xlsx](Juice%20Shop%20-%20IDOR%20Report.xlsx) |
+| SQL Injection in Login | Authentication bypass as administrator via the login form | A03:2021 Injection | Browser, Postman | [Juice Shop - SQL Injection Report.xlsx](Juice%20Shop%20-%20SQL%20Injection%20Report.xlsx) |
 
 ## Structure
 
