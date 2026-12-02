@@ -15,7 +15,7 @@ Security check-ups and penetration test reports for [OWASP Juice Shop](https://g
 | SQL Injection in Login | Authentication bypass as administrator via the login form | A05:2025 Injection | Browser, Postman | [Juice Shop - SQL Injection Report.xlsx](Juice%20Shop%20-%20SQL%20Injection%20Report.xlsx) |
 | XSS with Nuclei (CVE check) | Reflected XSS in the `q` parameter, missing security headers, technology disclosure | A05:2025 Injection, A02:2025 Security Misconfiguration | Nuclei, Katana | [Juice Shop - XSS with Nuclei CVE Check Report.xlsx](Juice%20Shop%20-%20XSS%20with%20Nuclei%20CVE%20Check%20Report.xlsx) |
 | Business Logic (cart quantity) | Negative basket quantity reduces the order total | A06:2025 Insecure Design | OWASP ZAP | [Juice Shop - Business Logic Report.xlsx](Juice%20Shop%20-%20Business%20Logic%20Report.xlsx) |
-| JWT Signature Bypass (`alg: none`) | Unsigned JWT with `role: admin` accepted, full user list returned from `/api/Users` | A07:2025 Authentication Failures, A04:2025 – Cryptographic Failures | curl, Python 3, browser DevTools | [Juice Shop - JWT alg none Report.xlsx](Juice%20Shop%20-%20JWT%20alg%20none%20Report.xlsx) |
+| JWT Signature Bypass (`alg: none`) | Unsigned JWT with `role: admin` accepted, full user list returned from `/api/Users` | A07:2025 Authentication Failures, A04:2025 Cryptographic Failures | curl, Python 3, browser DevTools | [Juice Shop - JWT alg none Report.xlsx](Juice%20Shop%20-%20JWT%20alg%20none%20Report.xlsx) |
 
 ## Structure
 
