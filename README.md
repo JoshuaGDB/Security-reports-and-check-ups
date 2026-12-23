@@ -17,6 +17,7 @@ Security check-ups and penetration test reports for [OWASP Juice Shop](https://g
 | Business Logic (cart quantity) | Negative basket quantity reduces the order total | A06:2025 Insecure Design | OWASP ZAP | [Juice Shop - Business Logic Report.xlsx](Juice%20Shop%20-%20Business%20Logic%20Report.xlsx) |
 | API Documentation Exposure | Unauthenticated Swagger UI and OpenAPI spec, undocumented B2B order endpoint with broken function-level authorization | A02:2025 Security Misconfiguration, A01:2025 Broken Access Control, A06:2025 Insecure Design | curl, jq, python3 | [Juice Shop - API Documentation Exposure Report.xlsx](Juice%20Shop%20-%20API%20Documentation%20Exposure%20Report.xlsx) |
 | Password Reset via Security Questions | Reset with security-question answers guessable from in-app OSINT data; per-account brute-force limit | A07:2025 Authentication Failures, A02:2025 Security Misconfiguration | curl, exiftool, manual review | [Juice Shop - Password Reset Security Questions Report.xlsx](Juice%20Shop%20-%20Password%20Reset%20Security%20Questions%20Report.xlsx) |
+| HTML Sanitization in REST API | Stored HTML/JavaScript in products, reviews, feedback and profile sent directly to the API; output escaping in the UI | A05:2025 Injection, A06:2025 Insecure Design, A02:2025 Security Misconfiguration | curl, Python, DevTools | [Juice Shop - HTML Sanitization API Report.xlsx](Juice%20Shop%20-%20HTML%20Sanitization%20API%20Report.xlsx) |
 
 ## Structure
 
